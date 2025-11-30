@@ -1,9 +1,13 @@
 import { useState } from "react";
 import Movies from "./components/Movies/Movies";
+import MovieByTitle from "./components/Movies/MovieByTitle";
 import AddMovieForm from "./components/Movies/AddMovieForm";
 import Books from "./components/Books/Books";
+import BooksByAuthor from "./components/Books/BooksByAuthor"
+import BooksByTitle from "./components/Books/BooksByTitle"
 import AddBookForm from "./components/Books/AddBookForm";
 import Hotels from "./components/Hotels/Hotels";
+import HotelDetails from "./components/Hotels/HotelDetails";
 import AddHotelForm from "./components/Hotels/AddHotelForm";
 
 export default function App() {
@@ -45,6 +49,7 @@ export default function App() {
         <>
           <h3 className="mb-3">Movies</h3>
           <Movies />
+          <MovieByTitle title="Lagaan"/>
           <AddMovieForm />
         </>
       )}
@@ -52,6 +57,8 @@ export default function App() {
         <>
           <h3 className="mb-3">Books</h3>
           <Books />
+          <BooksByAuthor author="Harper Lee"/>
+          <BooksByTitle title="The Da Vinci Code"/>
           <AddBookForm />
         </>
       )}
@@ -59,6 +66,7 @@ export default function App() {
         <>
           <h3 className="mb-3">Hotels</h3>
           <Hotels />
+          <HotelDetails hotelName="Sunset Resort"/>
           <AddHotelForm />
         </>
       )}

@@ -1,7 +1,7 @@
 import useFetch from "../../useFetch";
 
 const HotelDetails = ({hotelName}) => {
-     const {data, loading, error} = useFetch(`http://localhost:3000/hotels/${hotelName}`);
+     const {data, loading, error} = useFetch(`https://backend-course-be5-reactbackend.vercel.app/hotels/${hotelName}`);
     console.log(data, loading, error);
     return data ? (
         <>

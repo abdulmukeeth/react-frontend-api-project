@@ -44,7 +44,7 @@ const AddHotelForm = () => {
         e.preventDefault();
 
         try {
-            const response = await fetch("http://localhost:3000/hotels", {
+            const response = await fetch("https://backend-course-be5-reactbackend.vercel.app/hotels", {
                 method: "POST",
                 headers: { "Content-Type": "application/json" },
                 body: JSON.stringify(formData),

@@ -1,7 +1,8 @@
 import useFetch from "../../useFetch";
 
 const MovieByTitle = ({ title}) => {
-    const {data, loading, error } = useFetch(`http://localhost:3000/movies/title/${title}`)
+    console.log(title);
+    const {data, loading, error } = useFetch(`https://backend-course-be5-reactbackend.vercel.app/movies/title/${title}`)
     console.log(data,loading,error);
     
     const getEmbedUrl = (url) => {

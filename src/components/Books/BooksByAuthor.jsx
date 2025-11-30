@@ -1,7 +1,7 @@
 import useFetch from "../../useFetch";
 
 const BooksByAuthor = ({ author }) => {
-    const {data, loading, error} = useFetch(`http://localhost:3000/books/author/${author}`);
+    const {data, loading, error} = useFetch(`https://backend-course-be5-reactbackend.vercel.app/books/author/${author}`);
     console.log(data, loading, error);
     return data ? (
         <div>

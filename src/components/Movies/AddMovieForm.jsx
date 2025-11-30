@@ -32,7 +32,7 @@ const AddMovieForm = () => {
     const handleSubmit = async (event) => {
         event.preventDefault();
         try {
-            const response = await fetch("http://localhost:3000/movies", {
+            const response = await fetch("https://backend-course-be5-reactbackend.vercel.app/movies", {
                 method: "POST",
                 headers: {
                     "Content-Type": "application/json",
